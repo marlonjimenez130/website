@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your price in thirty seconds · Glasswake Mobile Detailing (sample)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../../fonts/fonts.css">
+<style>
+:root{--white:#fff;--warm:#f5f2ec;--ink:#1f1f1f;--mute:#6a6a6a;--line:#dcdcdc;--black:#010101;--serif:"Newsreader",Didot,Georgia,serif;--sans:"Gill Sans","Gill Sans MT",Cabin,"Trebuchet MS",sans-serif;--gut:clamp(20px,5.6vw,56px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--warm);color:var(--ink);font-family:var(--serif);font-weight:300;font-size:18px;line-height:1.5;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.kick{font-family:var(--sans);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.mute{color:var(--mute)}
+.strip{background:var(--black);color:#fff;text-align:center;padding:11px var(--gut);font-family:var(--sans);font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:22px var(--gut);border-bottom:1px solid var(--line);background:var(--white)}
+.brand{font-size:24px;font-weight:400;letter-spacing:-.02em}
+main{max-width:1120px;margin:0 auto;padding:0 var(--gut) 96px}
+.hero{padding:clamp(48px,9vw,104px) 0 clamp(36px,6vw,64px);max-width:760px}
+h1{font-weight:300;font-size:clamp(44px,7.4vw,88px);line-height:1.04;letter-spacing:-.03em;font-variation-settings:"opsz" 72;text-wrap:balance;margin:14px 0 20px}
+.hero p{font-size:clamp(19px,2.2vw,23px);max-width:30em}
+form{display:grid;gap:clamp(40px,6vw,64px)}
+fieldset{border:0;min-width:0}
+legend{display:flex;align-items:baseline;gap:14px;width:100%;padding-bottom:18px;font-size:clamp(26px,3.2vw,36px);line-height:1.15;letter-spacing:-.02em}
+legend b{font-weight:300;color:var(--mute);font-variant-numeric:lining-nums;min-width:.7em}
+.opts{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.opt{position:relative;display:block;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:20px 22px;cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
+.opt:hover{border-color:#9a9a9a}
+.opt:has(input:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.opt:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:3px}
+.opt strong{display:block;font-weight:400;font-size:22px;letter-spacing:-.015em}
+.opt small{display:block;font-family:var(--sans);font-size:14.5px;color:var(--mute);margin-top:2px}
+.tick{position:absolute;right:18px;top:20px;width:22px;height:22px;border:1px solid var(--line);border-radius:50%}
+.opt:has(input:checked) .tick{background:var(--ink);border-color:var(--ink)}
+.opt:has(input:checked) .tick::after{content:"";position:absolute;left:7px;top:3.5px;width:5px;height:10px;border:solid #fff;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.menu{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.menu .opt{padding:26px 24px 24px}
+.amt{display:block;font-size:clamp(52px,6vw,68px);line-height:1;letter-spacing:-.035em;font-variation-settings:"opsz" 72;margin:18px 0 4px;font-variant-numeric:lining-nums}
+.unit{font-family:var(--sans);font-size:14.5px;color:var(--mute)}
+.menu ul{list-style:none;margin-top:18px;border-top:1px solid var(--line)}
+.menu li{padding:10px 0;border-bottom:1px solid var(--line);font-family:var(--sans);font-size:15.5px;line-height:1.4}
+.menu li:last-child{border-bottom:0;padding-bottom:0}
+.pick{display:inline-block;font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:var(--ink);color:#fff;border-radius:99px;padding:4px 10px;margin-bottom:10px}
+.book{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:clamp(22px,4vw,36px)}
+.sum{font-size:clamp(22px,2.6vw,28px);letter-spacing:-.015em;padding-bottom:20px;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.fields{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.fields label{display:block;font-family:var(--sans);font-size:14.5px}
+.fields input{display:block;width:100%;margin-top:6px;font:400 17px/1.3 var(--sans);color:var(--ink);background:var(--white);border:1px solid #8a8a8a;border-radius:10px;padding:13px 14px;min-height:50px}
+.go{margin-top:24px;width:100%;font:500 17px/1 var(--sans);letter-spacing:.02em;color:#fff;background:var(--ink);border:0;border-radius:99px;padding:19px 28px;min-height:56px;cursor:pointer;transition:background .2s}
+.go:hover{background:#000}
+.fine{font-family:var(--sans);font-size:14.5px;color:var(--mute);margin-top:16px;max-width:44em}
+#done{margin-top:22px;background:var(--warm);border-radius:12px;padding:20px 22px}
+#done strong{display:block;font-weight:400;font-size:24px;letter-spacing:-.015em}
+#done p{font-family:var(--sans);font-size:15.5px;margin-top:6px}
+footer{border-top:1px solid var(--line);padding:28px var(--gut) 40px;font-family:var(--sans);font-size:14.5px;color:var(--mute);text-align:center}
+@media (min-width:760px){.go{width:auto;min-width:260px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<p class="strip">Concept page · sample, not a real business</p>
+<header class="top">
+  <span class="brand">Glasswake</span>
+  <span class="kick mute">Mobile detailing · Naples</span>
+</header>
+
+<main>
+  <div class="hero">
+    <p class="kick mute">Instant quote</p>
+    <h1>Your price in thirty seconds.</h1>
+    <p>Two questions, then the full menu with your real price. No call, and no waiting for someone to write back.</p>
+  </div>
+
+  <form id="quote">
+    <fieldset>
+      <legend><b>1</b> What do you drive?</legend>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="size" value="car" checked><strong>Car</strong><small>Sedan, coupe, hatchback</small><span class="tick" aria-hidden="true"></span></label>
+        <label class="opt"><input type="radio" name="size" value="suv"><strong>SUV or truck</strong><small>Two rows of seats</small><span class="tick" aria-hidden="true"></span></label>
+        <label class="opt"><input type="radio" name="size" value="large"><strong>Van or large SUV</strong><small>Three rows of seats</small><span class="tick" aria-hidden="true"></span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><b>2</b> How often?</legend>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="plan" value="once" checked><strong>Just once</strong><small>One visit, pay per visit</small><span class="tick" aria-hidden="true"></span></label>
+        <label class="opt"><input type="radio" name="plan" value="monthly"><strong>Every month</strong><small>Same day each month, 15% less</small><span class="tick" aria-hidden="true"></span></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><b>3</b> Your quote. Pick one.</legend>
+      <div class="opts menu">
+        <label class="opt"><input type="radio" name="pkg" value="wash" data-name="Hand wash"><strong>Hand wash</strong><small>About 45 minutes</small><span class="tick" aria-hidden="true"></span>
+          <span class="amt" id="p-wash">$65</span><span class="unit" id="u-wash">one time</span>
+          <ul><li>Foam wash and hand dry</li><li>Wheels and tires cleaned</li><li>Windows, outside</li></ul></label>
+        <label class="opt"><input type="radio" name="pkg" value="inout" data-name="Inside and out" checked><span class="pick">Most picked</span><strong>Inside and out</strong><small>About 2 hours</small><span class="tick" aria-hidden="true"></span>
+          <span class="amt" id="p-inout">$145</span><span class="unit" id="u-inout">one time</span>
+          <ul><li>Everything in Hand wash</li><li>Vacuum, seats and carpets</li><li>Dash, doors and cup holders wiped</li><li>Windows, inside</li></ul></label>
+        <label class="opt"><input type="radio" name="pkg" value="full" data-name="Full detail"><strong>Full detail</strong><small>About 4 hours</small><span class="tick" aria-hidden="true"></span>
+          <span class="amt" id="p-full">$265</span><span class="unit" id="u-full">one time</span>
+          <ul><li>Everything in Inside and out</li><li>Clay bar and machine wax</li><li>Seats and carpets shampooed</li><li>Leather cleaned and conditioned</li></ul></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend><b>4</b> Hold your day</legend>
+      <div class="book">
+        <p class="sum" id="sum" aria-live="polite">Inside and out · $145</p>
+        <div class="fields">
+          <label>Day<input type="date" name="day" required></label>
+          <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+          <label>Mobile number<input type="tel" name="tel" autocomplete="tel" inputmode="tel" required></label>
+        </div>
+        <button class="go" type="submit">Hold my spot</button>
+        <p class="fine">On a real page this step opens a secure checkout to keep a card on file; you pay after the work is done. This sample takes no card and sends nothing.</p>
+        <div id="done" role="status" tabindex="-1" hidden>
+          <strong>You're on the calendar.</strong>
+          <p id="done-line"></p>
+          <p class="mute">Sample only: nothing was sent or saved.</p>
+        </div>
+      </div>
+    </fieldset>
+  </form>
+</main>
+
+<footer>A sample page by Marlon Jimenez, web designer in Naples, Florida. The business, prices and services are made up.</footer>
+<script src="quote.js"></script>
+</body>
+</html>
